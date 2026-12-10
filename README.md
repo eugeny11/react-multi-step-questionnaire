@@ -5,6 +5,12 @@ A configuration-driven multi-step questionnaire application built with React, Re
 
 Developed as a standalone portfolio project by Eugeny Iakovlev — Nemeton Web Portals.
 
+## Live Demo
+
+[Launch the application](https://eugeny11.github.io/react-multi-step-questionnaire/)
+
+The application is automatically tested, built, and deployed to GitHub Pages using GitHub Actions.
+
 ## Project Overview
 
 This application demonstrates a modular approach to building interactive questionnaires with centralized state management, dynamic form rendering, validation, persistent drafts, and asynchronous submission.
